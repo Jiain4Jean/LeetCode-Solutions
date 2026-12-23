@@ -19,6 +19,7 @@ Each solution includes my implementation and code comments.
 ## Array
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0015-3sum) |
 | [0239-sliding-window-maximum](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0239-sliding-window-maximum) |
 ## Queue
 |  |
@@ -40,4 +41,12 @@ Each solution includes my implementation and code comments.
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0239-sliding-window-maximum) |
+## Two Pointers
+|  |
+| ------- |
+| [0015-3sum](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0015-3sum) |
+## Sorting
+|  |
+| ------- |
+| [0015-3sum](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0015-3sum) |
 <!---LeetCode Topics End-->
