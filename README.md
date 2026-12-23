@@ -57,5 +57,14 @@ Each solution includes my implementation and code comments.
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 | [0076-minimum-window-substring](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0076-minimum-window-substring) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
