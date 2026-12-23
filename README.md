@@ -28,6 +28,7 @@ Each solution includes my implementation and code comments.
 ## Sliding Window
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0076-minimum-window-substring) |
 | [0239-sliding-window-maximum](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0239-sliding-window-maximum) |
 ## Heap (Priority Queue)
 |  |
@@ -49,4 +50,12 @@ Each solution includes my implementation and code comments.
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0015-3sum) |
+## Hash Table
+|  |
+| ------- |
+| [0076-minimum-window-substring](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0076-minimum-window-substring) |
+## String
+|  |
+| ------- |
+| [0076-minimum-window-substring](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0076-minimum-window-substring) |
 <!---LeetCode Topics End-->
