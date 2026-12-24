@@ -22,6 +22,7 @@ Each solution includes my implementation and code comments.
 | [0015-3sum](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0015-3sum) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0239-sliding-window-maximum](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0239-sliding-window-maximum) |
+| [0739-daily-temperatures](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
 ## Queue
 |  |
 | ------- |
@@ -66,6 +67,7 @@ Each solution includes my implementation and code comments.
 | [0020-valid-parentheses](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0155-min-stack) |
+| [0739-daily-temperatures](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -78,4 +80,8 @@ Each solution includes my implementation and code comments.
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
