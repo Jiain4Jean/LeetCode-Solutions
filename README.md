@@ -22,6 +22,7 @@ Each solution includes my implementation and code comments.
 | [0015-3sum](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0015-3sum) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0239-sliding-window-maximum](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0239-sliding-window-maximum) |
 | [0739-daily-temperatures](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0853-car-fleet) |
@@ -96,5 +97,6 @@ Each solution includes my implementation and code comments.
 ## Binary Search
 |  |
 | ------- |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0875-koko-eating-bananas](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0875-koko-eating-bananas) |
 <!---LeetCode Topics End-->
