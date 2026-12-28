@@ -54,6 +54,7 @@ Each solution includes my implementation and code comments.
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0015-3sum) |
+| [0141-linked-list-cycle](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
 ## Sorting
 |  |
 | ------- |
@@ -63,6 +64,7 @@ Each solution includes my implementation and code comments.
 |  |
 | ------- |
 | [0076-minimum-window-substring](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0076-minimum-window-substring) |
+| [0141-linked-list-cycle](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
 ## String
 |  |
 | ------- |
@@ -105,8 +107,13 @@ Each solution includes my implementation and code comments.
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0021-merge-two-sorted-lists) |
+| [0141-linked-list-cycle](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
 ## Recursion
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0021-merge-two-sorted-lists) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
