@@ -55,6 +55,7 @@ Each solution includes my implementation and code comments.
 | ------- |
 | [0015-3sum](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0015-3sum) |
 | [0141-linked-list-cycle](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
+| [0143-reorder-list](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0143-reorder-list) |
 ## Sorting
 |  |
 | ------- |
@@ -75,6 +76,7 @@ Each solution includes my implementation and code comments.
 | ------- |
 | [0020-valid-parentheses](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0084-largest-rectangle-in-histogram) |
+| [0143-reorder-list](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0155-min-stack) |
 | [0739-daily-temperatures](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
@@ -108,10 +110,12 @@ Each solution includes my implementation and code comments.
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
+| [0143-reorder-list](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0143-reorder-list) |
 ## Recursion
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0021-merge-two-sorted-lists) |
+| [0143-reorder-list](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0143-reorder-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
