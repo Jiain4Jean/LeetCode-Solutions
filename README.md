@@ -101,4 +101,12 @@ Each solution includes my implementation and code comments.
 | [0033-search-in-rotated-sorted-array](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0875-koko-eating-bananas](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0875-koko-eating-bananas) |
+## Linked List
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0021-merge-two-sorted-lists) |
+## Recursion
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0021-merge-two-sorted-lists) |
 <!---LeetCode Topics End-->
