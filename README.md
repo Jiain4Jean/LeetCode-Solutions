@@ -25,6 +25,7 @@ Each solution includes my implementation and code comments.
 | [0150-evaluate-reverse-polish-notation](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0239-sliding-window-maximum](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0239-sliding-window-maximum) |
+| [0287-find-the-duplicate-number](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0739-daily-temperatures](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0853-car-fleet) |
 | [0875-koko-eating-bananas](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0875-koko-eating-bananas) |
@@ -56,6 +57,7 @@ Each solution includes my implementation and code comments.
 | [0015-3sum](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0015-3sum) |
 | [0141-linked-list-cycle](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0143-reorder-list) |
+| [0287-find-the-duplicate-number](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 ## Sorting
 |  |
 | ------- |
@@ -105,6 +107,7 @@ Each solution includes my implementation and code comments.
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0287-find-the-duplicate-number](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0875-koko-eating-bananas](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0875-koko-eating-bananas) |
 ## Linked List
 |  |
@@ -123,4 +126,13 @@ Each solution includes my implementation and code comments.
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
+| [0287-find-the-duplicate-number](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Jiain4Jean/LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
